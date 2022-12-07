@@ -18,4 +18,5 @@ This module is the timer for our project. The game begins when the timer begins,
 
 # Citing borrowed and reused code
 * Cover image of NES controller - https://www.amazon.com/Official-Original-Nintendo-NES-Controller/dp/B01MSO1ZLS
-* 
+* ned_controller.v - https://github.com/jconenna/Yoshis-Nightmare/blob/master/source/nes_controller.v
+* debounce.v - https://github.com/FPGADude/Digital-Design/blob/main/FPGA%20Projects/VGA%20Projects/Pong%20pt1/debounce.v
