@@ -17,5 +17,5 @@ prng stands for Pseudorandom Number Generator. It's a shift register thats given
 This module is the timer for our project. The game begins when the timer begins, and ends when the countdown reaches zero. Our timer uses the internal clock of the ALTERA DE2-115 FPGA board, and counts the clicks at 50 MHZ in order to countdown in real time.
 
 # Citing borrowed and reused code
-* Cover image of NES controller -[ ](https://www.amazon.com/Official-Original-Nintendo-NES-Controller/dp/B01MSO1ZLS)
+* Cover image of NES controller -(https://www.amazon.com/Official-Original-Nintendo-NES-Controller/dp/B01MSO1ZLS)
 * 
