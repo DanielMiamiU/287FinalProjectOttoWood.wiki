@@ -2,3 +2,5 @@
 
 # Introduction
 NES Bop It - By Daniel Wood and Nicholas Otto
+
+A modern remake of a childhood classic, this project is a Verilog rebuild of the handheld game  bop it. This project uses implementation of Verilog to build the internals of the game on an ALTERA DE2-115 FPGA board and uses a Nintendo Entertainment system (NES) controller for user input needed to play the game.
