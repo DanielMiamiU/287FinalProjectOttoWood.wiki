@@ -16,6 +16,7 @@ prng stands for Pseudorandom Number Generator. It's a shift register thats given
 ## timer2
 This module is the timer for our project. The game begins when the timer begins, and ends when the countdown reaches zero. Our timer uses the internal clock of the ALTERA DE2-115 FPGA board, and counts the clicks at 50 MHZ in order to countdown in real time.
 # Video
+Working project
 https://www.youtube.com/shorts/txHs9r5lPds
 # Conclusion
 This project took us a about 35-40 hours to complete, including time spend in the lab writing code and testing our designs, as well as work outside of the lab designing the logic of our modules, and how they would work together. The most difficult part of this project was to instantiate all of our modules in the design we had planned. We had a total of 9 modules, and over fifty inputs and outputs. Towards the end of our work for the project, these variables became very difficult to keep track of, and caused us a lot of issues during testing. Some of these issues were...
