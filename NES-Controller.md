@@ -1,5 +1,6 @@
 # nes_controller
 The code that was used in our project was created by another github user, the link to his project is at the bottom of the home page.
+
 ![image](https://user-images.githubusercontent.com/119625865/206560135-32fb1f03-ca44-418c-8158-9d414478c257.png) 
 This is a diagram of the pin outputs for the NES controller port. We found the functionality of these ports and hardwired them to a breadboard. We then connected the breadboard to the J15 Expansion Header on the ALTERA DE2-115 FPGA board, and used those pins as inputs for our top module, and our module ButtonCheck.
 ## 
