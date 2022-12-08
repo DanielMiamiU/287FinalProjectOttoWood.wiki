@@ -16,7 +16,14 @@ prng stands for Pseudorandom Number Generator. It's a shift register thats given
 ## timer2
 This module is the timer for our project. The game begins when the timer begins, and ends when the countdown reaches zero. Our timer uses the internal clock of the ALTERA DE2-115 FPGA board, and counts the clicks at 50 MHZ in order to countdown in real time.
 # Conclusion
-This project took us a about 35-40 hours to complete, including time spend in the lab writing code and testing our designs, as well as work outside of the lab designing the logic of our modules, and how they would work together. The most difficult part of this project was to instantiate all of our modules in the design we had planned. We had a total of
+This project took us a about 35-40 hours to complete, including time spend in the lab writing code and testing our designs, as well as work outside of the lab designing the logic of our modules, and how they would work together. The most difficult part of this project was to instantiate all of our modules in the design we had planned. We had a total of 9 modules, and over fifty inputs and outputs. Towards the end of our work for the project, these variables became very difficult to keep track of, and caused us a lot of issues during testing. Some of these issues were...
+* receiving inputs from the NES controller during certain states
+* overriding score inputs from the Nes buttons debouncing
+* receiving output from the pseudorandom number generator
+
+We believe that with the proper skills, and more alloted time to invest in the project, there are multiple improvements that could be made, here are a few...
+* Beginning the game by pressing the NES "start" button. Our build of the game required the use of a reset switch to begin the game, as well as control other factors. This reset switch was mapped onto the FPGA board, but it would be possible to have both a reset switch, as well as a start indicator switch. This is something we could have implemented into our design, but would have required extra time, as well as a few large changes to our code.
+
 
 # Citing borrowed and reused code
 * Cover image of NES controller - https://www.amazon.com/Official-Original-Nintendo-NES-Controller/dp/B01MSO1ZLS
