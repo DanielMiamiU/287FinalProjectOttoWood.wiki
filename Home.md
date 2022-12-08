@@ -23,9 +23,11 @@ This project took us a about 35-40 hours to complete, including time spend in th
 
 We believe that with the proper skills, and more alloted time to invest in the project, there are multiple improvements that could be made, here are a few...
 * Beginning the game by pressing the NES "start" button. Our build of the game required the use of a reset switch to begin the game, as well as control other factors. This reset switch was mapped onto the FPGA board, but it would be possible to have both a reset switch, as well as a start indicator switch. This is something we could have implemented into our design, but would have required extra time, as well as a few large changes to our code.
+* Streamlining the output of the Pseudorandom Number Generator. Our design for the pseudorandom number generator was timed by the clk, so it was instantaneously and infinitely generating new numbers. At a moment, we would then set a wire equal to the output of our prng module to decide the desired button input. The issue with this is, at the rate these numbers were being generated, our seven segment display would sometimes jump from one desired input to anothe. We are not entirely sure why this happened, but we believe it has something to do with the way our buttons debounce.
 
 
 # Citing borrowed and reused code
+* prng.v was built to replicate the shift register used in exam three, but was modified for our specific purposes
 * Cover image of NES controller - https://www.amazon.com/Official-Original-Nintendo-NES-Controller/dp/B01MSO1ZLS
 * nes_controller.v - https://github.com/jconenna/Yoshis-Nightmare/blob/master/source/nes_controller.v
 * debounce.v - https://github.com/FPGADude/Digital-Design/blob/main/FPGA%20Projects/VGA%20Projects/Pong%20pt1/debounce.v
