@@ -12,7 +12,7 @@ This file in our project is the top module and the most important of all our mod
 ## ButtonCheck
 This file holds the module responsible for receiving and analyzing the user input provided by the NES controller. It has its own finite state machine for this. The module first gets the pseudorandom number from our prng.v file and holds it. The module then receives the input from the user and NES controller. The finite state machine has parameters to check what button was pressed, and compared that to the random value generated. If the user inputs the correct button, a "done" signal is produced to indicate a change in score. 
 ## prng
-prng stands for Pseudorandom Number Generator. It's a shift register thats given an initial strand. That initial strand it then taken and randomized through a series of xor gates between the bits of the strand, and outputs that random number. The possibilities for the number generated are parameters set to certain inputs on the NES controller.
+prng stands for Pseudorandom Number Generator. It's a shift register thats given an initial strand. That initial strand is then taken and randomized through a series of xor gates between the bits of the strand, and outputs the generated number. We designed our sift register for seven different possibilities, with each corresponding with a button on the NES controller.
 ## timer2
 This module is the timer for our project. The game begins when the timer begins, and ends when the countdown reaches zero. Our timer uses the internal clock of the ALTERA DE2-115 FPGA board, and counts the clicks at 50 MHZ in order to countdown in real time.
 
